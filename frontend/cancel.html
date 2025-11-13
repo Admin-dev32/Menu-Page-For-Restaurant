@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="cancelTitle">Checkout Canceled | Bako Business Branding</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="translations.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="aux-page">
+    <div class="background-aurora" aria-hidden="true"></div>
+    <header class="navbar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <div>
+          <p class="brand-name" data-i18n="brandName">Bako Business Branding</p>
+          <p class="brand-tagline" data-i18n="brandTagline">Liquid Glass Menus for Restaurants</p>
+        </div>
+      </div>
+      <button class="language-toggle" id="languageToggle" aria-label="Change language">
+        <span id="languageLabel">ES</span>
+      </button>
+    </header>
+
+    <main class="aux-container">
+      <section class="glass-card">
+        <h1 data-i18n="cancelHeading">Your checkout was canceled</h1>
+        <p data-i18n="cancelMessage">
+          No worries—your card was not charged. You can pick up where you left off
+          at any time. Need help choosing a package? We are ready to answer your
+          questions.
+        </p>
+        <a class="primary-button" href="index.html" data-i18n="retryCheckout">Return to packages</a>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p class="footer-copy">© <span id="year"></span> Bako Business Branding</p>
+    </footer>
+  </body>
+</html>

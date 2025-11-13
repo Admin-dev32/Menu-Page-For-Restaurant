@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="successTitle">Payment Successful | Bako Business Branding</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="translations.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="aux-page">
+    <div class="background-aurora" aria-hidden="true"></div>
+    <header class="navbar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <div>
+          <p class="brand-name" data-i18n="brandName">Bako Business Branding</p>
+          <p class="brand-tagline" data-i18n="brandTagline">Liquid Glass Menus for Restaurants</p>
+        </div>
+      </div>
+      <button class="language-toggle" id="languageToggle" aria-label="Change language">
+        <span id="languageLabel">ES</span>
+      </button>
+    </header>
+
+    <main class="aux-container">
+      <section class="glass-card">
+        <h1 data-i18n="successHeading">Thank you for your purchase!</h1>
+        <p data-i18n="successMessage">
+          We received your setup payment. Our team will contact you within 24 hours to
+          collect assets and begin your bilingual menu design.
+        </p>
+        <div class="info-box" id="subscriptionBox">
+          <h2 data-i18n="subscriptionHeading">Keep your menu online</h2>
+          <p data-i18n="subscriptionDescription">
+            If you selected the Standard or Interactive Menu, continue hosting and
+            receive monthly updates for $15/month. Activate your subscription below.
+          </p>
+          <button class="primary-button" id="subscriptionButton" data-i18n="subscriptionButton">
+            Start monthly subscription
+          </button>
+        </div>
+        <a class="primary-button" href="index.html" data-i18n="backHome">Back to home</a>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p class="footer-copy">© <span id="year"></span> Bako Business Branding</p>
+    </footer>
+  </body>
+</html>

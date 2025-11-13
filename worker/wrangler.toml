@@ -1,0 +1,10 @@
+name = "bako-business-branding-worker"
+main = "worker.js"
+compatibility_date = "2024-05-01"
+
+[vars]
+FRONTEND_URL = "https://your-frontend.example"
+STRIPE_PUBLISHABLE_KEY = "pk_test_replace_me"
+
+[env.production.vars]
+FRONTEND_URL = "https://bakobusinessbranding.com"

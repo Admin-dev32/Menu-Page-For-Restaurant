@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bako Business Branding | Digital Restaurant Menus</title>
+    <meta
+      name="description"
+      content="Purchase bilingual digital menu services for your restaurant with Bako Business Branding. Choose from standard, interactive, or eCommerce menu packages."
+    />
+    <meta property="og:title" content="Bako Business Branding – Digital Menus" />
+    <meta
+      property="og:description"
+      content="Modern bilingual restaurant menu solutions with seamless Stripe checkout."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bakobusinessbranding.com" />
+    <meta property="og:image" content="https://bakobusinessbranding.com/og-image.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="translations.js"></script>
+    <script defer src="https://js.stripe.com/v3/"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="background-aurora" aria-hidden="true"></div>
+    <header class="navbar" role="banner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <div>
+          <p class="brand-name" data-i18n="brandName">Bako Business Branding</p>
+          <p class="brand-tagline" data-i18n="brandTagline">
+            Liquid Glass Menus for Restaurants
+          </p>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#services" data-i18n="navServices">Services</a>
+        <a class="nav-link" href="#process" data-i18n="navProcess">Process</a>
+        <a class="nav-link" href="policy.html" data-i18n="navPolicies">Policies</a>
+      </nav>
+      <button class="language-toggle" id="languageToggle" aria-label="Change language">
+        <span id="languageLabel">ES</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <h1 class="hero-title" data-i18n="heroTitle">
+            Digital Menus with Liquid Glass Design
+          </h1>
+          <p class="hero-text" data-i18n="heroSubtitle">
+            Impress your diners with bilingual, futuristic menus. Choose the
+            package that matches your restaurant and launch in days.
+          </p>
+          <a class="primary-button" href="#services" data-i18n="heroCta">Explore Packages</a>
+        </div>
+        <div class="hero-card" role="img" aria-label="Preview of digital menu design">
+          <div class="hero-card-inner">
+            <p class="hero-card-title" data-i18n="heroCardTitle">Featured Dishes</p>
+            <ul>
+              <li data-i18n="heroDishOne">Smoked Citrus Salmon</li>
+              <li data-i18n="heroDishTwo">Achiote Grilled Chicken</li>
+              <li data-i18n="heroDishThree">House-Made Horchata</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="section-heading">
+          <h2 data-i18n="servicesHeading">Pick the experience that fits your menu</h2>
+          <p data-i18n="servicesDescription">
+            Select a service type and your menu size. We calculate the setup fee
+            instantly and generate a secure Stripe Checkout session for you.
+          </p>
+        </div>
+
+        <div class="services-grid" role="group" aria-labelledby="services">
+          <article class="service-card" data-option="option1">
+            <div class="card-header">
+              <h3 data-i18n="option1Title">Standard Digital Menu</h3>
+              <p data-i18n="option1Subtitle">
+                Polished layout using your photos and branding assets.
+              </p>
+            </div>
+            <ul class="features">
+              <li data-i18n="option1Feature1">Bilingual layout included</li>
+              <li data-i18n="option1Feature2">Responsive design for all devices</li>
+              <li data-i18n="option1Feature3">One free monthly update</li>
+            </ul>
+            <div class="selection">
+              <label for="option1Items" data-i18n="itemRangeLabel">Number of items</label>
+              <select id="option1Items" class="item-select" data-option-select="option1">
+                <option value="" data-i18n="selectPlaceholder">Select an option</option>
+                <option value="1-15">1-15</option>
+                <option value="15-30">15-30</option>
+                <option value="30-45">30-45</option>
+                <option value="45-60">45-60</option>
+              </select>
+              <p class="price-display" aria-live="polite">
+                <span data-i18n="setupFee">Setup Fee:</span>
+                <span class="price" data-price="option1">$0</span>
+              </p>
+            </div>
+            <button class="primary-button checkout" data-checkout="option1" disabled>
+              <span data-i18n="checkoutButton">Checkout</span>
+            </button>
+            <p class="subscription-note" data-i18n="subscriptionNoteRecurring">
+              After setup, keep it live for $15/month with one update included.
+            </p>
+          </article>
+
+          <article class="service-card" data-option="option2">
+            <div class="card-header">
+              <h3 data-i18n="option2Title">Interactive Animated Menu</h3>
+              <p data-i18n="option2Subtitle">
+                Animated sections and spotlight sliders to highlight signature dishes.
+              </p>
+            </div>
+            <ul class="features">
+              <li data-i18n="option2Feature1">Dynamic motion graphics</li>
+              <li data-i18n="option2Feature2">Built to boost promotions</li>
+              <li data-i18n="option2Feature3">Monthly performance check-in</li>
+            </ul>
+            <div class="selection">
+              <label for="option2Items" data-i18n="itemRangeLabel">Number of items</label>
+              <select id="option2Items" class="item-select" data-option-select="option2">
+                <option value="" data-i18n="selectPlaceholder">Select an option</option>
+                <option value="1-15">1-15</option>
+                <option value="15-30">15-30</option>
+                <option value="30-45">30-45</option>
+                <option value="45-60">45-60</option>
+              </select>
+              <p class="price-display" aria-live="polite">
+                <span data-i18n="setupFee">Setup Fee:</span>
+                <span class="price" data-price="option2">$0</span>
+              </p>
+            </div>
+            <button class="primary-button checkout" data-checkout="option2" disabled>
+              <span data-i18n="checkoutButton">Checkout</span>
+            </button>
+            <p class="subscription-note" data-i18n="subscriptionNoteRecurring">
+              After setup, keep it live for $15/month with one update included.
+            </p>
+          </article>
+
+          <article class="service-card" data-option="option3">
+            <div class="card-header">
+              <h3 data-i18n="option3Title">Fully Interactive Online Store</h3>
+              <p data-i18n="option3Subtitle">
+                Complete eCommerce menu with ordering, cart, and checkout.
+              </p>
+            </div>
+            <ul class="features">
+              <li data-i18n="option3Feature1">Stripe-powered ordering</li>
+              <li data-i18n="option3Feature2">Inventory & modifier support</li>
+              <li data-i18n="option3Feature3">Marketing automations available</li>
+            </ul>
+            <div class="selection">
+              <label for="option3Items" data-i18n="itemRangeLabel">Number of items</label>
+              <select id="option3Items" class="item-select" data-option-select="option3">
+                <option value="" data-i18n="selectPlaceholder">Select an option</option>
+                <option value="1-15">1-15</option>
+                <option value="15-30">15-30</option>
+                <option value="30-45">30-45</option>
+                <option value="45-60">45-60</option>
+              </select>
+              <p class="price-display" aria-live="polite">
+                <span data-i18n="setupFee">Setup Fee:</span>
+                <span class="price" data-price="option3">$0</span>
+              </p>
+            </div>
+            <button class="primary-button checkout" data-checkout="option3" disabled>
+              <span data-i18n="checkoutButton">Checkout</span>
+            </button>
+            <p class="subscription-note" data-i18n="subscriptionNoteOption3">
+              Monthly subscription pricing is estimated based on order volume.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="process" id="process">
+        <div class="section-heading">
+          <h2 data-i18n="processHeading">How it works</h2>
+          <p data-i18n="processIntro">
+            We make it simple to launch your new digital menu in as little as one week.
+          </p>
+        </div>
+        <ol class="process-steps">
+          <li>
+            <span class="step-number">1</span>
+            <div>
+              <h3 data-i18n="processStep1Title">Choose your experience</h3>
+              <p data-i18n="processStep1Desc">
+                Select the package and item bracket that matches your restaurant.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">2</span>
+            <div>
+              <h3 data-i18n="processStep2Title">Secure checkout</h3>
+              <p data-i18n="processStep2Desc">
+                Complete payment via Stripe. We confirm your order instantly.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">3</span>
+            <div>
+              <h3 data-i18n="processStep3Title">Deliver assets</h3>
+              <p data-i18n="processStep3Desc">
+                Provide photos, menu items, and branding. We start designing immediately.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">4</span>
+            <div>
+              <h3 data-i18n="processStep4Title">Launch & support</h3>
+              <p data-i18n="processStep4Desc">
+                Review, approve, and publish your menu. Get monthly updates as needed.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cta" aria-labelledby="ctaTitle">
+        <div class="cta-card">
+          <h2 id="ctaTitle" data-i18n="ctaTitle">Ready to refresh your restaurant experience?</h2>
+          <p data-i18n="ctaSubtitle">
+            Our bilingual team combines design and strategy to keep your menu
+            ahead of the competition.
+          </p>
+          <a class="primary-button" href="#services" data-i18n="ctaButton">Select a package</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div>
+        <p data-i18n="footerAddress">Bako Business Branding · Bakersfield, CA</p>
+        <p>
+          <a href="tel:16614030004" class="footer-link" data-i18n="footerPhone">
+            Call: 661-403-0004
+          </a>
+        </p>
+      </div>
+      <div>
+        <a class="footer-link" href="policy.html" data-i18n="footerPolicy">Terms & Policies</a>
+        <a class="footer-link" href="success.html" data-i18n="footerSuccess">Payment Success Info</a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Bako Business Branding</p>
+    </footer>
+  </body>
+</html>
